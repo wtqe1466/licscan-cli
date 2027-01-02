@@ -39,6 +39,8 @@ Text output is one line per manifest: a flag, the license, and the path.
 The scanner is lexical: it does not resolve SPDX expressions, follow
 `SEE LICENSE IN` pointers, or verify that the declared license matches the
 shipped text. Treat a clean run as a first pass, not a compliance sign-off.
+Deny rules are compared case-insensitively, so `gpl-3.0` and `GPL-3.0` behave
+the same way.
 
 ## Tests
 
